@@ -70,6 +70,6 @@ The underlying model is **Restormer**, fine-tuned on a motion blur dataset. It i
 ## ✏️ Credits
 
 - Based on the [Restormer](https://github.com/swz30/Restormer) architecture
-- Fine-tuned and deployed as part of the course project by Abhijit Bhalekar [MCS24003], Saurabh Kumar Prajapati[MCS24004], Vishal Varala[MCS24014]
+- Fine-tuned and deployed as part of the course project by Abhijit Bhalekar [MCS24003], Saurabh Kumar Prajapati[MCS24004], Vaibhav Agrawal[MCS24007]
 
 ---
